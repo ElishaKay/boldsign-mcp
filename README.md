@@ -143,6 +143,10 @@ Add the following configuration snippet to your Cline MCP configuration file.
 
 Refer to the [Cline MCP configuration guide](https://docs.cline.bot/mcp-servers/configuring-mcp-servers) for more information on Cline MCP setup.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/boldsign-boldsign-mcp).
+
 ## Available Tools
 
 This MCP server provides access to the following tools via the BoldSign API:
